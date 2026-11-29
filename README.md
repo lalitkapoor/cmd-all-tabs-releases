@@ -6,7 +6,7 @@ This repository only hosts the downloads.
 
 ## Download
 
-Get the latest **CmdAllTabs-x.y.z.zip** from [Releases](https://github.com/lalitkapoor/cmd-all-tabs-releases/releases/latest).
+**[Download the latest version](https://github.com/lalitkapoor/cmd-all-tabs-releases/releases/latest/download/CmdAllTabs.zip)** (always the newest release), or browse [all releases](https://github.com/lalitkapoor/cmd-all-tabs-releases/releases) and their notes.
 
 ## Install
 
